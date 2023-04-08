@@ -5,7 +5,7 @@
 **To create a console app under dotnet 6/7**
 - `dotnet new console -o MigrationClassGenerator`
 
-***To install a package for commandLine***
+***To use the commandLine package install ***
 
 - `dotnet add package System.CommandLine --prerelease` or
 - `NuGet\Install-Package System.CommandLine -Version 2.0.0-beta4.22272.1`
