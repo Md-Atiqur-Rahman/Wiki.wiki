@@ -1,7 +1,8 @@
 
 ### Create a global tool 
 
-- **Create a console app under dotnet 6/7**
+
+**To create a console app under dotnet 6/7**
 - `dotnet new console -o MigrationClassGenerator`
 
 ***To install a package for commandLine***
