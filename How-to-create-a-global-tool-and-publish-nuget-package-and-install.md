@@ -10,7 +10,7 @@
 - `dotnet add package System.CommandLine --prerelease` or
 - `NuGet\Install-Package System.CommandLine -Version 2.0.0-beta4.22272.1`
 
-***Go to Your .Csporj***
+***Go to Your .Csporj, Add this***
 
 
 `````````
