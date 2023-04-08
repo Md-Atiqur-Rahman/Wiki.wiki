@@ -1,5 +1,5 @@
 
-### Create a global tool 
+### Create a global tool and Install
 
 
 **To create a console app under dotnet 6/7**
