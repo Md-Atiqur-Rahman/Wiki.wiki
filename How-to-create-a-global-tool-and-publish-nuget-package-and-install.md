@@ -46,7 +46,7 @@
 
  - `dotnet tool uninstall --global MigrationClassGenerator`
 
-### Now publish your Nuget package into git hub
+### Publish your Nuget package into Git hub
 	  
 	   - //Create a nuget.config file in your solution
    
@@ -98,7 +98,7 @@ Now you can check on your Github repository
       </ItemGroup>
 
 
-### Then
+### Install Package
 
  - `dotnet restore`
  - `dotnet tool install --global MigrationClassGenerator`
@@ -107,11 +107,11 @@ Now you can check on your Github repository
 
  - `dotnet tool install -g MigrationClassGenerator --version 1.0.0`
 
- ### Finally
+ ### To get Final output
 
  - `migrate-mongo --create <classname>`
 
- ### Uninstall
+ ### Uninstall Pckage
  - `dotnet tool uninstall --global MigrationClassGenerator`
  
 
