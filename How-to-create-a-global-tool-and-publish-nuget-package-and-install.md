@@ -117,4 +117,9 @@ Now you can check on your Github repository
  
 
 
-
+reference:
+for commandline- 
+global tool - https://learn.microsoft.com/en-us/dotnet/core/tools/global-tools
+publish a package - https://learn.microsoft.com/en-us/nuget/quickstart/create-and-publish-a-package-using-the-dotnet-cli
+youtube - https://www.youtube.com/watch?v=Ik9O954AlsE
+chat gpt
