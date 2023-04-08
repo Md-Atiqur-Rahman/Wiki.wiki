@@ -46,7 +46,7 @@
 
  - `dotnet tool uninstall --global MigrationClassGenerator`
 
-# Now publish your Nuget package into git hub
+### Now publish your Nuget package into git hub
 	  
 	   - //Create a nuget.config file in your solution
    
