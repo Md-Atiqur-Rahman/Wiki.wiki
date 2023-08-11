@@ -17,47 +17,49 @@ To see log into Seq Dashboard as like
   6. Install-Package Serilog.Formatting.Compact
 
 # Appsettings configuration 
+````
+{
+  "AllowedHosts": "*",
+  "Serilog": {
+    "Using": [],
+    "MinimumLevel": {
+      "Default": "Information",
+      "Override": {
+        "Microsoft": "Warning",
+        "System": "Warning"
+      }
+    },
+    "Enrich": [ "FromLogContext", "WithThreadId", "WithMachineName", "WithProcessId" ],
+    "WriteTo": [
+      {
+        "Name": "Console"
+      },
+      {
+        "Name": "File",
+        "Args": {
+          "path": "D:\\RND\\Test\\SeqLog\\logs\\log.txt",
+          "outputTemplate": "{Timestamp:G} {Message}{NewLine:1}{Exception:1}"
+        }
+      },
+      {
+        "Name": "File",
+        "Args": {
+          "path": "D:\\RND\\Test\\SeqLog\\logs\\logs.json",
+          "formatter": "Serilog.Formatting.Json.JsonFormatter, Serilog"
+        }
+      },
+      {
+        "Name": "Seq",
+        "Args": {
+          "serverUrl": "http://localhost:8081"
+        }
+      }
+    ]
 
-`  {`
-  `"AllowedHosts": "*",`
-  `"Serilog": {`
-    `"Using": [],`
-    `"MinimumLevel": {`
-      `"Default": "Information",`
-      `"Override": {`
-        `"Microsoft": "Warning",`
-        `"System": "Warning"`
-      `}`
-    `},`
-    `"Enrich": [ "FromLogContext", "WithThreadId", "WithMachineName", "WithProcessId" ],`
-    `"WriteTo": [`
-      `{`
-        `"Name": "Console"`
-      `},`
-      `{`
-        `"Name": "File",`
-        `"Args": {`
-          `"path": "D:\\RND\\Test\\SeqLog\\logs\\log.txt",`
-          `"outputTemplate": "{Timestamp:G} {Message}{NewLine:1}{Exception:1}"`
-        `}`
-      `},`
-      `{`
-        `"Name": "File",`
-        `"Args": {`
-          `"path": "D:\\RND\\Test\\SeqLog\\logs\\logs.json",`
-          `"formatter": "Serilog.Formatting.Json.JsonFormatter, Serilog"`
-        `}`
-      `},`
-      `{`
-        `"Name": "Seq",`
-        `"Args": {`
-          `"serverUrl": "http://localhost:8081"`
-        `}`
-      `}`
-    `]`
+  }
+}
 
-  `}`
-`}`
+````
 
 #  Program file
   
