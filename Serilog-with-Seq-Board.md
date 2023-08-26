@@ -65,6 +65,27 @@ To see log into Seq Dashboard as like
   
  ![program](https://github.com/Md-Atiqur-Rahman/SerilogwithSeq/assets/37808900/8511bb44-39d0-4d04-96ec-bb8f50697a43)
 
+ - **You can copy code from here**
+
+  ````
+  
+#region serilog
+
+
+var configuration = new ConfigurationBuilder()
+    .AddJsonFile("appsettings.json")
+    .Build();
+Log.Logger = new LoggerConfiguration()
+    .ReadFrom.Configuration(configuration)
+    .CreateLogger();
+
+//to login globally
+builder.Logging.AddSerilog();
+//builder.Host.UseSerilog();
+#endregion
+````
+
+
 # Create Log into your Action
   ![method](https://github.com/Md-Atiqur-Rahman/SerilogwithSeq/assets/37808900/b7406f74-25ec-4b26-b354-1bc3152eaead)
 
