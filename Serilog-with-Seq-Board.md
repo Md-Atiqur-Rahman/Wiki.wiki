@@ -15,6 +15,7 @@ To see log into Seq Dashboard as like
   4. Install-Package  Serilog.Enrichers.Thread
   5. Install-Package  Serilog.Enrichers.Process
   6. Install-Package Serilog.Formatting.Compact
+  7. Install-Package Serilog.Sinks.Seq
 
 # Appsettings configuration 
 ````
